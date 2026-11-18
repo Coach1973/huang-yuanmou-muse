@@ -1,0 +1,101 @@
+{
+  "generation": {
+    "note": "9 張圖：8 張一次生成成功，無重出；IMG-009 原為人像插畫，教練提供本人照片後已換成真實照片（720x846、31KB）。其餘 8 張為 AI 生成插畫，原始檔 2048px、286-676KB，已統一壓縮為長邊 1000px、WebP 品質 72，現為 25-82KB，全部低於 200KB。",
+    "regenerated": 0,
+    "total": 9
+  },
+  "images": [
+    {
+      "desc_zh": "府城老街導覽主視覺：廟宇屋脊、紅磚牆、榕樹、燈籠，導覽員舉小旗帶隊。",
+      "file": "images/IMG-001.webp",
+      "id": "IMG-001",
+      "prompt_en": "Wide warm flat illustration of a historic Tainan old street at golden afternoon light, red-brick walls, traditional Taiwanese temple roof ridge with swallow-tail curves, a small tour guide holding a small triangular flag leading a small group of visitors along a stone-paved lane, banyan tree shade, paper lanterns, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "開場主視覺",
+      "size_kb": 63,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "安平古堡：紅磚城牆與瞭望塔，遊客散步。",
+      "file": "images/IMG-002.webp",
+      "id": "IMG-002",
+      "prompt_en": "Warm flat illustration of Anping Fort in Tainan, Taiwan, red-brick historic fortress walls and watchtower under a clear blue sky, green lawn in front, a few visitors strolling on a path, banyan trees, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "專長區・府城地標",
+      "size_kb": 52,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "赤崁樓：紅磚樓閣、石龜碑林與庭園水池。",
+      "file": "images/IMG-003.webp",
+      "id": "IMG-003",
+      "prompt_en": "Warm flat illustration of Chihkan Tower in Tainan, Taiwan, historic red-brick pavilion with layered tiled roofs and nine stone tortoise steles in a garden pond, visitors walking on stone paths, afternoon light, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "專長區・府城地標",
+      "size_kb": 61,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "臺南孔廟：紅柱廟宇、曲線屋頂與老榕樹庭院。",
+      "file": "images/IMG-004.webp",
+      "id": "IMG-004",
+      "prompt_en": "Warm flat illustration of Tainan Confucius Temple, Taiwan, elegant historic temple with red pillars, curved tiled roof and a large old banyan tree in a quiet courtyard, stone pavement, a scholar with books walking slowly, soft morning light, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "專長區・府城地標",
+      "size_kb": 82,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "億載金城：海邊紅磚古堡、護城草地與大砲，黃昏天色。",
+      "file": "images/IMG-005.webp",
+      "id": "IMG-005",
+      "prompt_en": "Warm flat illustration of Eternal Golden Castle in Tainan, Taiwan, historic red-brick coastal fortress by the sea at sunset, green grass moat, cannons on the ramparts, a few visitors on the walkway, warm golden sky, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "專長區・府城地標",
+      "size_kb": 45,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "老街走讀：導覽員舉旗為遊客解說紅磚老屋。",
+      "file": "images/IMG-006.webp",
+      "id": "IMG-006",
+      "prompt_en": "Warm flat illustration of a guided walking tour in a Tainan old street, a friendly guide with a small flag pointing toward an old red-brick house with wooden shutters, a diverse small group of visitors listening, laundry lines and potted plants, brick wall texture, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "活動時間軸下方",
+      "size_kb": 61,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "書籍與地圖桌景：翻開的舊書、府城地圖、羅盤、眼鏡。",
+      "file": "images/IMG-007.webp",
+      "id": "IMG-007",
+      "prompt_en": "Warm flat illustration of a scholar desk still life, an open old history book, a folded paper map of an old Taiwanese city, a brass compass, reading glasses and a small potted plant on a wooden desk, soft window light, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "著作區",
+      "size_kb": 25,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "協會成立／走讀群像：導覽員與在地居民在紅磚建築前合影。",
+      "file": "images/IMG-008.webp",
+      "id": "IMG-008",
+      "prompt_en": "Warm flat illustration of a joyful founding gathering of a tour guide association in Tainan, a large friendly group of diverse guides and local residents standing together in front of a historic red-brick building, some holding small flags, festive paper lanterns and bunting, no text, no letters, no numbers, no watermark.",
+      "ratio": "16:9",
+      "section": "協會區",
+      "size_kb": 76,
+      "size_px": "1000x562"
+    },
+    {
+      "desc_zh": "黃源謀本人真實照片（教練提供）：活動現場留影，穿黃色背心、比讚。",
+      "file": "images/IMG-009.webp",
+      "id": "IMG-009",
+      "prompt_en": "",
+      "ratio": "4:5",
+      "section": "開場主視覺・人像",
+      "size_kb": 31,
+      "size_px": "720x846"
+    }
+  ],
+  "note": "主視覺 IMG-009 為教練提供的本人真實照片；其餘 8 張為 AI 生成插畫，非真實照片；圖中無文字、數字、浮水印、商標。",
+  "page": "黃源謀個人品牌單頁"
+}
